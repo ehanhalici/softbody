@@ -1,0 +1,3 @@
+- [ ] refactoring
+- [ ] carpisma yeniden yazilacak
+- [ ] cismin olusturlmasi ve esneklik sayilari yeniden duzenlenecek
